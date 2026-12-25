@@ -65,6 +65,13 @@ Tested SAML single sign-on using Brian Luke's Microsoft Entra ID credentials. Br
 Reviewed the sign-in logs in Microsoft Entra ID to confirm that Brian Luke successfully authenticated to the SAML Toolkit. The logs showed successful sign-in attempts with no authentication errors on those attempts.
 <img width="1917" height="812" alt="image" src="https://github.com/user-attachments/assets/d1e1f6fe-9c81-45bf-a700-fd650961ca76" />
 
+### Unauthorized Access Testing
+
+Tested SAML single sign-on using Carol Living's Entra ID account without assigning her to the application. Entra ID denied access with error code AADSTS50105, confirming that users who are not assigned to the application cannot access it through SSO.
+<img width="1917" height="861" alt="image" src="https://github.com/user-attachments/assets/b19201dc-2af9-4e8e-8af7-fa5a4fcfd146" />
+
+
+
 
 
 
