@@ -75,6 +75,14 @@ Tested SAML single sign-on using Carol Living's Entra ID account without assigni
 Reviewed Carol Living's sign-in logs in Microsoft Entra ID and confirmed that her sign-in failed with error code 50105 because she was not assigned to the application. This verified that the application access restrictions were working as expected.
 <img width="1910" height="856" alt="image" src="https://github.com/user-attachments/assets/6abbd6c7-23d3-4b49-bd0f-ef56fc3f7bf7" />
 
+## Phase 4: OAuth 2.0 Authorization
+
+### Application Registration
+
+Registered an application named OAuth-Graph-Lab in Microsoft Entra ID to test OAuth 2.0 authorization and API access using Microsoft Graph and Postman. Configured the application as single-tenant to restrict access to users within the organization's directory.
+<img width="1912" height="861" alt="image" src="https://github.com/user-attachments/assets/3b9714af-92df-426d-92aa-e6c48fc729b2" />
+
+
 
 
 
