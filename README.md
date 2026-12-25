@@ -82,6 +82,13 @@ Reviewed Carol Living's sign-in logs in Microsoft Entra ID and confirmed that he
 Registered an application named OAuth-Graph-Lab in Microsoft Entra ID to test OAuth 2.0 authorization and API access using Microsoft Graph and Postman. Configured the application as single-tenant to restrict access to users within the organization's directory.
 <img width="1912" height="861" alt="image" src="https://github.com/user-attachments/assets/3b9714af-92df-426d-92aa-e6c48fc729b2" />
 
+### API Permissions
+
+Verified the Microsoft Graph User.Read delegated permission for the registered application. This permission allows the application to read the signed-in user's profile without requesting access to other users' information, following the principle of least privilege.
+<img width="1915" height="857" alt="image" src="https://github.com/user-attachments/assets/6565d6f3-6021-4a7f-be8d-5ba438e1ed4e" />
+
+
+
 
 
 
