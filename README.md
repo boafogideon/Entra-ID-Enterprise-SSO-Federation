@@ -37,6 +37,13 @@ Configured the enterprise application to require user assignment, ensuring that 
 Assigned Brian Luke to the Microsoft Entra SAML Toolkit application to simulate enterprise access provisioning and enforce application access restrictions.
 <img width="1917" height="857" alt="image" src="https://github.com/user-attachments/assets/b731afc8-db31-4792-a647-6bdbcce684a8" />
 
+### SAML Service Provider Configuration
+
+Configured the SAML Toolkit using Microsoft Entra ID's identity provider information and SAML signing certificate. The application generated service provider-specific sign-on and assertion consumer service (ACS) URLs for the SSO integration.
+<img width="1915" height="820" alt="image" src="https://github.com/user-attachments/assets/d9f31f3f-0fc2-4571-bd68-8711ce38c626" />
+
+
+
 
 
 
