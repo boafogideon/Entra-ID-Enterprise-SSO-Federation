@@ -114,10 +114,10 @@ Configured OpenID Connect scopes in Postman to obtain an ID token from Microsoft
 This demonstrated how OIDC provides user identity information to applications through ID tokens.
 <img width="1050" height="701" alt="image" src="https://github.com/user-attachments/assets/cc29ee35-44c2-4797-97a3-6aa1822623fb" />
 
-## Project Summary
+## Conclusion
 
-Implemented SAML-based single sign-on, OAuth 2.0 authorization, and OpenID Connect authentication using Microsoft Entra ID.
+Successfully configured SAML 2.0, OAuth 2.0, and OpenID Connect (OIDC) using Microsoft Entra ID, Microsoft Graph, and Postman.
 
-Tested authorized and unauthorized application access, reviewed sign-in logs, configured delegated API permissions, and inspected ID token claims.
+Tested authorized and unauthorized application access, reviewed sign-in logs, enforced API permissions, and inspected ID token claims.
 
-This project demonstrates hands-on experience with enterprise application integration, identity federation, authentication, authorization, and least privilege.
+This project strengthened my understanding of enterprise application integration, identity federation, single sign-on, authentication, authorization, and the principle of least privilege.
