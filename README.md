@@ -22,6 +22,13 @@ This project simulates an enterprise identity environment using Microsoft Entra 
 - Microsoft Graph API
 - GitHub
 
+## Phase 2: Enterprise Application Integration
+
+Added the Microsoft Entra SAML Toolkit application to Microsoft Entra ID to simulate enterprise application integration and configure SAML-based single sign-on (SSO).
+
+<img width="1917" height="865" alt="image" src="https://github.com/user-attachments/assets/a4c1b6a0-f48d-473d-83ae-c8b7acb7897f" />
+
+
 ## Project Status
 
 In Progress
