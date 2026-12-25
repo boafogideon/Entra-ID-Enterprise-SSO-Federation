@@ -87,6 +87,13 @@ Registered an application named OAuth-Graph-Lab in Microsoft Entra ID to test OA
 Verified the Microsoft Graph User.Read delegated permission for the registered application. This permission allows the application to read the signed-in user's profile without requesting access to other users' information, following the principle of least privilege.
 <img width="1915" height="857" alt="image" src="https://github.com/user-attachments/assets/6565d6f3-6021-4a7f-be8d-5ba438e1ed4e" />
 
+### Redirect URI Configuration
+
+Configured the Postman Redirect URI in Microsoft Entra ID to ensure that users are redirected back to Postman after signing in and authorizing access. This allows Postman to receive the authorization code needed to request an OAuth 2.0 access token.
+<img width="1911" height="857" alt="image" src="https://github.com/user-attachments/assets/ec807384-0319-47a3-b68f-012835ed9571" />
+
+
+
 
 
 
