@@ -59,6 +59,10 @@ Verified that the Name ID uses the email address format and is mapped to the use
 Tested SAML single sign-on using Brian Luke's Microsoft Entra ID credentials. Brian successfully signed into the SAML Toolkit without using his separate application password, confirming that the SAML integration worked.
 <img width="1917" height="861" alt="sc77" src="https://github.com/user-attachments/assets/1b25d98b-ddbd-4dcf-a5c6-edf628e1e98a" />
 <img width="1917" height="866" alt="image" src="https://github.com/user-attachments/assets/60065cac-bdf3-407e-84ac-9486109c62ad" />
+
+### Sign-in Log Verification
+
+Reviewed the sign-in logs in Microsoft Entra ID to confirm that Brian Luke successfully authenticated to the SAML Toolkit. The logs showed successful sign-in attempts with no authentication errors on those attempts.
 <img width="1917" height="812" alt="image" src="https://github.com/user-attachments/assets/d1e1f6fe-9c81-45bf-a700-fd650961ca76" />
 
 
