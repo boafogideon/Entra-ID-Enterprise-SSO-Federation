@@ -44,7 +44,7 @@ Configured the SAML Toolkit using Microsoft Entra ID's identity provider informa
 
 ### Basic SAML Configuration
 
-Configured the Entity ID, Assertion Consumer Service (ACS) URL, and Sign-on URL in Microsoft Entra ID using the service provider's configuration information. These settings establish the application identity and define the endpoints used for SAML authentication.
+Configured the Entity ID, Reply URL, and Sign-on URL in Microsoft Entra ID using the information provided by the SAML Toolkit. This allows Entra ID to identify the application and know where to send the authentication response after a user signs in.
 <img width="1915" height="861" alt="image" src="https://github.com/user-attachments/assets/d38ff5b8-de23-4616-9c72-350b1f234d2b" />
 
 
