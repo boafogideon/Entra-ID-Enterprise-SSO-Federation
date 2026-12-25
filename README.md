@@ -107,33 +107,9 @@ Used Postman to obtain an OAuth 2.0 access token from Microsoft Entra ID and ret
 Attempted to retrieve all Entra ID users through Microsoft Graph using the same access token. The request returned a 403 Forbidden response because the application only had User.Read permission, demonstrating least privilege and proper enforcement of API permissions.
 <img width="1582" height="987" alt="image" src="https://github.com/user-attachments/assets/d4ecfe0c-752a-4998-ba0e-0327af52b6ab" />
 
+## Phase 6: OpenID Connect (OIDC)
 
+Configured OpenID Connect scopes in Postman to obtain an ID token from Microsoft Entra ID. Decoded and inspected the token to review Kelly White's identity information, token issuer, audience, and expiration time.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Project Status
-
-In Progress
+This demonstrated how OIDC provides user identity information to applications through ID tokens.
+<img width="1050" height="701" alt="image" src="https://github.com/user-attachments/assets/cc29ee35-44c2-4797-97a3-6aa1822623fb" />
