@@ -70,6 +70,12 @@ Reviewed the sign-in logs in Microsoft Entra ID to confirm that Brian Luke succe
 Tested SAML single sign-on using Carol Living's Entra ID account without assigning her to the application. Entra ID denied access with error code AADSTS50105, confirming that users who are not assigned to the application cannot access it through SSO.
 <img width="1917" height="861" alt="image" src="https://github.com/user-attachments/assets/b19201dc-2af9-4e8e-8af7-fa5a4fcfd146" />
 
+### Failed Sign-in Log Verification
+
+Reviewed Carol Living's sign-in logs in Microsoft Entra ID and confirmed that her sign-in failed with error code 50105 because she was not assigned to the application. This verified that the application access restrictions were working as expected.
+<img width="1910" height="856" alt="image" src="https://github.com/user-attachments/assets/6abbd6c7-23d3-4b49-bd0f-ef56fc3f7bf7" />
+
+
 
 
 
