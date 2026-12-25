@@ -47,6 +47,13 @@ Configured the SAML Toolkit using Microsoft Entra ID's identity provider informa
 Configured the Entity ID, Reply URL, and Sign-on URL in Microsoft Entra ID using the information provided by the SAML Toolkit. This allows Entra ID to identify the application and know where to send the authentication response after a user signs in.
 <img width="1915" height="861" alt="image" src="https://github.com/user-attachments/assets/d38ff5b8-de23-4616-9c72-350b1f234d2b" />
 
+### SAML Attributes and Claims
+
+Verified that the Name ID uses the email address format and is mapped to the user's UPN in Microsoft Entra ID. This allows the application to identify the user and match their Entra ID identity to their application account during SAML authentication.
+<img width="1911" height="860" alt="image" src="https://github.com/user-attachments/assets/89f3a756-3148-4db5-b493-6287c17da848" />
+
+
+
 
 
 
