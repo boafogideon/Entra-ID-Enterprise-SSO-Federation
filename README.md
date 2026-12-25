@@ -97,6 +97,12 @@ Configured the Postman Redirect URI in Microsoft Entra ID to ensure that users a
 Attempted to retrieve user profile information from Microsoft Graph using Postman without providing an access token. The API returned a 401 Unauthorized response, confirming that a valid access token is required to access the resource.
 <img width="1572" height="965" alt="image" src="https://github.com/user-attachments/assets/adfcd4e4-a678-4f9e-adc8-a6ae53e08870" />
 
+### Successful OAuth 2.0 API Request
+
+Used Postman to obtain an OAuth 2.0 access token from Microsoft Entra ID and retrieve Kelly White's profile through Microsoft Graph using the delegated User.Read permission. The request returned a 200 OK response, confirming successful API access.
+<img width="1582" height="987" alt="image" src="https://github.com/user-attachments/assets/84b18d93-1f71-4bfb-be37-8a7a40493978" />
+
+
 
 
 
