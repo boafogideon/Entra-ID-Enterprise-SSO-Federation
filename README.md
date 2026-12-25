@@ -31,7 +31,6 @@ Added the Microsoft Entra SAML Toolkit application to Microsoft Entra ID to simu
 
 Configured the enterprise application to require user assignment, ensuring that only explicitly assigned users can access the application. This supports the principle of least privilege.
 <img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/216e5a4c-bc3e-4d2b-8b18-05ceebb27f53" />
-*Figure 2: Application access restricted through required user assignment.*
 
 
 
