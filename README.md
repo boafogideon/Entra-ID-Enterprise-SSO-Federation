@@ -42,6 +42,13 @@ Assigned Brian Luke to the Microsoft Entra SAML Toolkit application to simulate 
 Configured the SAML Toolkit using Microsoft Entra ID's identity provider information and SAML signing certificate. The application generated service provider-specific sign-on and assertion consumer service (ACS) URLs for the SSO integration.
 <img width="1915" height="820" alt="image" src="https://github.com/user-attachments/assets/d9f31f3f-0fc2-4571-bd68-8711ce38c626" />
 
+### Basic SAML Configuration
+
+Configured the Entity ID, Assertion Consumer Service (ACS) URL, and Sign-on URL in Microsoft Entra ID using the service provider's configuration information. These settings establish the application identity and define the endpoints used for SAML authentication.
+<img width="1915" height="861" alt="image" src="https://github.com/user-attachments/assets/d38ff5b8-de23-4616-9c72-350b1f234d2b" />
+
+
+
 
 
 
