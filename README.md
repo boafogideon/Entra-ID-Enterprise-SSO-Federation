@@ -92,6 +92,13 @@ Verified the Microsoft Graph User.Read delegated permission for the registered a
 Configured the Postman Redirect URI in Microsoft Entra ID to ensure that users are redirected back to Postman after signing in and authorizing access. This allows Postman to receive the authorization code needed to request an OAuth 2.0 access token.
 <img width="1911" height="857" alt="image" src="https://github.com/user-attachments/assets/ec807384-0319-47a3-b68f-012835ed9571" />
 
+### API Access Without an Access Token
+
+Attempted to retrieve user profile information from Microsoft Graph using Postman without providing an access token. The API returned a 401 Unauthorized response, confirming that a valid access token is required to access the resource.
+<img width="1572" height="965" alt="image" src="https://github.com/user-attachments/assets/adfcd4e4-a678-4f9e-adc8-a6ae53e08870" />
+
+
+
 
 
 
