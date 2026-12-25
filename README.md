@@ -102,6 +102,13 @@ Attempted to retrieve user profile information from Microsoft Graph using Postma
 Used Postman to obtain an OAuth 2.0 access token from Microsoft Entra ID and retrieve Kelly White's profile through Microsoft Graph using the delegated User.Read permission. The request returned a 200 OK response, confirming successful API access.
 <img width="1582" height="987" alt="image" src="https://github.com/user-attachments/assets/84b18d93-1f71-4bfb-be37-8a7a40493978" />
 
+### Unauthorized API Access Testing
+
+Attempted to retrieve all Entra ID users through Microsoft Graph using the same access token. The request returned a 403 Forbidden response because the application only had User.Read permission, demonstrating least privilege and proper enforcement of API permissions.
+<img width="1582" height="987" alt="image" src="https://github.com/user-attachments/assets/d4ecfe0c-752a-4998-ba0e-0327af52b6ab" />
+
+
+
 
 
 
